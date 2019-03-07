@@ -1,4 +1,4 @@
 Админка:
 
-![](images/EditБлюдо.png)
+![](http:/images/EditБлюдо.png)
       
